@@ -1,6 +1,6 @@
 ---
 title: "BadOmen Algorithmic Portfolio Performance & PnL Report"
-pubDatetime: 2026-12-03T00:00:13.997695+08:00
+pubDatetime: 2026-12-03T06:05:12.577262+08:00
 description: "Live performance metrics, active holdings, and historic equity curve for the BadOmen automated paper trading portfolio."
 featured: true
 draft: false
@@ -16,11 +16,11 @@ Welcome to the live performance dashboard for **BadOmen**, our automated algorit
 ## 📊 Portfolio Summary
 | Performance Metric | Value | description |
 | :--- | :--- | :--- |
-| **Net Portfolio Equity** | **$97,939.96** | Total current liquidation value of cash and stock holdings |
-| **Total Unrealized P&L** | 🟢 **+$716.71** (+0.74%) | Total return of current open holdings |
+| **Net Portfolio Equity** | **$97,696.72** | Total current liquidation value of cash and stock holdings |
+| **Total Unrealized P&L** | 🟢 **+$475.33** (+0.49%) | Total return of current open holdings |
 | **Cash Balance** | $56,787.89 | Idle reserve currency available for limit orders |
-| **Buying Power** | $294,655.47 | Margin-backed buying power for entry allocations |
-| **Report Updated** | `2026-12-03 00:00:13 (SGT)` | Timestamp of daily execution and sync run |
+| **Buying Power** | $293,974.39 | Margin-backed buying power for entry allocations |
+| **Report Updated** | `2026-12-03 06:05:12 (SGT)` | Timestamp of daily execution and sync run |
 
 ## 📈 Net Equity Growth Curve
 The chart below illustrates the historical performance of the account starting from our baseline capital funding of $100,000.00.
@@ -35,24 +35,24 @@ The chart below illustrates the exposure of our currently held active positions 
 ## 💼 Current Position Holdings
 | Ticker | Industry | Shares Owned | Average Entry Cost | Current Price | Unrealized P&L | Return (%) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $184.09 | 🔴 $-22.07 | -2.34% |
-| **AVGO** | Semiconductors | 14 | $340.61 | $339.02 | 🔴 $-22.26 | -0.47% |
-| **BLBD** | Farm & Heavy Construction Machinery | 14 | $61.73 | $58.45 | 🔴 $-45.85 | -5.30% |
-| **CELH** | Beverages - Non-Alcoholic | 3 | $29.71 | $33.63 | 🟢 +$11.75 | +13.18% |
-| **CPRI** | Luxury Goods | 42 | $13.78 | $18.01 | 🟢 +$177.66 | +30.70% |
-| **FIS** | Information Technology Services | 234 | $27.34 | $27.07 | 🔴 $-61.05 | -0.95% |
-| **GDS** | Information Technology Services | 3 | $32.77 | $13.17 | 🔴 $-58.80 | -59.81% |
-| **GOOGL** | Internet Content & Information | 16 | $299.22 | $292.83 | 🔴 $-102.24 | -2.14% |
-| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $103.00 | 🟢 +$254.40 | +25.92% |
-| **LRCX** | Semiconductor Equipment & Materials | 5 | $204.68 | $198.81 | 🔴 $-29.33 | -2.87% |
-| **MU** | Semiconductors | 7 | $699.72 | $733.13 | 🟢 +$233.82 | +4.77% |
-| **NESR** | Oil & Gas Equipment & Services | 3 | $28.74 | $20.57 | 🔴 $-24.52 | -28.44% |
-| **NU** | Banks - Regional | 249 | $13.05 | $12.66 | 🔴 $-95.91 | -2.95% |
-| **PATH** | Software - Infrastructure | 3 | $10.25 | $12.03 | 🟢 +$5.33 | +17.32% |
-| **PYPL** | Credit Services | 1 | $56.05 | $60.27 | 🟢 +$4.22 | +7.53% |
-| **SMCI** | Computer Hardware | 2 | $29.25 | $25.47 | 🔴 $-7.57 | -12.94% |
-| **SNDK** | Computer Hardware | 109 | $86.82 | $88.11 | 🟢 +$141.57 | +1.50% |
-| **WEN** | Restaurants | 257 | $8.02 | $9.41 | 🟢 +$357.56 | +17.34% |
+| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $178.67 | 🔴 $-49.19 | -5.22% |
+| **AVGO** | Semiconductors | 14 | $340.61 | $340.32 | 🔴 $-4.06 | -0.08% |
+| **BLBD** | Farm & Heavy Construction Machinery | 14 | $61.73 | $50.00 | 🔴 $-164.22 | -19.00% |
+| **CELH** | Beverages - Non-Alcoholic | 3 | $29.71 | $30.97 | 🟢 +$3.77 | +4.23% |
+| **CPRI** | Luxury Goods | 42 | $13.78 | $18.08 | 🟢 +$180.60 | +31.20% |
+| **FIS** | Information Technology Services | 234 | $27.34 | $26.92 | 🔴 $-97.32 | -1.52% |
+| **GDS** | Information Technology Services | 3 | $32.77 | $13.15 | 🔴 $-58.86 | -59.87% |
+| **GOOGL** | Internet Content & Information | 16 | $299.22 | $291.19 | 🔴 $-128.48 | -2.68% |
+| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $103.35 | 🟢 +$258.60 | +26.35% |
+| **LRCX** | Semiconductor Equipment & Materials | 5 | $204.68 | $198.89 | 🔴 $-28.93 | -2.83% |
+| **MU** | Semiconductors | 7 | $699.72 | $717.50 | 🟢 +$124.44 | +2.54% |
+| **NESR** | Oil & Gas Equipment & Services | 3 | $28.74 | $20.15 | 🔴 $-25.77 | -29.89% |
+| **NU** | Banks - Regional | 249 | $13.05 | $12.52 | 🔴 $-130.77 | -4.03% |
+| **PATH** | Software - Infrastructure | 3 | $10.25 | $11.87 | 🟢 +$4.86 | +15.80% |
+| **PYPL** | Credit Services | 1 | $56.05 | $58.89 | 🟢 +$2.84 | +5.07% |
+| **SMCI** | Computer Hardware | 2 | $29.25 | $25.64 | 🔴 $-7.23 | -12.35% |
+| **SNDK** | Computer Hardware | 109 | $86.82 | $89.03 | 🟢 +$241.34 | +2.55% |
+| **WEN** | Restaurants | 257 | $8.02 | $9.40 | 🟢 +$353.70 | +17.15% |
 
 ## 🔴 Recent Realized Trades
 | Ticker | Shares Sold | Entry Price | Exit Price | Strategy Trigger | Realized Return | Exit Date |
