@@ -1,6 +1,6 @@
 ---
 title: "BadOmen Algorithmic Portfolio Performance & PnL Report"
-pubDatetime: 2026-12-10T00:00:17.088465+08:00
+pubDatetime: 2026-12-10T06:05:12.511020+08:00
 description: "Live performance metrics, active holdings, and historic equity curve for the BadOmen automated paper trading portfolio."
 featured: true
 draft: false
@@ -16,11 +16,11 @@ Welcome to the live performance dashboard for **BadOmen**, our automated algorit
 ## 📊 Portfolio Summary
 | Performance Metric | Value | description |
 | :--- | :--- | :--- |
-| **Net Portfolio Equity** | **$97,419.70** | Total current liquidation value of cash and stock holdings |
-| **Total Unrealized P&L** | 🟢 **+$646.00** (+0.67%) | Total return of current open holdings |
-| **Cash Balance** | $80,599.28 | Idle reserve currency available for limit orders |
-| **Buying Power** | $334,341.54 | Margin-backed buying power for entry allocations |
-| **Report Updated** | `2026-12-10 00:00:17 (SGT)` | Timestamp of daily execution and sync run |
+| **Net Portfolio Equity** | **$97,405.31** | Total current liquidation value of cash and stock holdings |
+| **Total Unrealized P&L** | 🟢 **+$577.50** (+0.60%) | Total return of current open holdings |
+| **Cash Balance** | $82,525.67 | Idle reserve currency available for limit orders |
+| **Buying Power** | $339,836.92 | Margin-backed buying power for entry allocations |
+| **Report Updated** | `2026-12-10 06:05:12 (SGT)` | Timestamp of daily execution and sync run |
 
 ## 📈 Net Equity Growth Curve
 The chart below illustrates the historical performance of the account starting from our baseline capital funding of $100,000.00.
@@ -35,28 +35,28 @@ The chart below illustrates the exposure of our currently held active positions 
 ## 💼 Current Position Holdings
 | Ticker | Industry | Shares Owned | Average Entry Cost | Current Price | Unrealized P&L | Return (%) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AMTM** | Engineering & Construction | 125 | $25.95 | $24.79 | 🔴 $-145.12 | -4.47% |
-| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $175.71 | 🔴 $-63.99 | -6.79% |
-| **BLBD** | Farm & Heavy Construction Machinery | 5 | $61.73 | $40.81 | 🔴 $-104.60 | -33.89% |
-| **CPRI** | Luxury Goods | 13 | $13.78 | $16.73 | 🟢 +$38.28 | +21.37% |
-| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $103.60 | 🟢 +$261.60 | +26.65% |
-| **LRCX** | Semiconductor Equipment & Materials | 2 | $204.70 | $188.52 | 🔴 $-32.36 | -7.90% |
-| **MU** | Semiconductors | 3 | $697.91 | $734.72 | 🟢 +$110.41 | +5.27% |
-| **SNDK** | Computer Hardware | 33 | $85.32 | $93.50 | 🟢 +$270.08 | +9.59% |
-| **T** | Telecom Services | 139 | $22.57 | $22.41 | 🔴 $-21.69 | -0.69% |
-| **WEN** | Restaurants | 257 | $8.02 | $9.32 | 🟢 +$333.40 | +16.17% |
+| **AMTM** | Engineering & Construction | 125 | $25.95 | $24.59 | 🔴 $-169.50 | -5.23% |
+| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $177.10 | 🔴 $-57.04 | -6.05% |
+| **BLBD** | Farm & Heavy Construction Machinery | 4 | $61.73 | $42.50 | 🔴 $-76.92 | -31.15% |
+| **CPRI** | Luxury Goods | 9 | $13.78 | $17.06 | 🟢 +$29.52 | +23.80% |
+| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $104.34 | 🟢 +$270.48 | +27.56% |
+| **LRCX** | Semiconductor Equipment & Materials | 1 | $204.70 | $193.62 | 🔴 $-11.08 | -5.41% |
+| **MU** | Semiconductors | 2 | $697.91 | $735.63 | 🟢 +$75.43 | +5.40% |
+| **PATH** | Software - Infrastructure | 325 | $9.92 | $9.87 | 🔴 $-16.25 | -0.50% |
+| **SNDK** | Computer Hardware | 22 | $85.32 | $94.16 | 🟢 +$194.57 | +10.37% |
+| **WEN** | Restaurants | 257 | $8.02 | $9.34 | 🟢 +$338.28 | +16.41% |
 
 ## 🔴 Recent Realized Trades
 | Ticker | Shares Sold | Entry Price | Exit Price | Strategy Trigger | Realized Return | Exit Date |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **BLBD** | 1 | $61.73 | $41.51 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-20.22** (-32.76%) | 2026-12-10 |
+| **CPRI** | 4 | $13.78 | $16.67 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+11.56** (++20.97%) | 2026-12-10 |
+| **LRCX** | 1 | $204.66 | $186.66 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-18.00** (-8.80%) | 2026-12-10 |
+| **MU** | 1 | $699.72 | $732.89 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+33.17** (++4.74%) | 2026-12-10 |
+| **SNDK** | 11 | $85.33 | $91.73 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+70.47** (++7.51%) | 2026-12-10 |
+| **T** | 139 | $22.57 | $22.40 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-23.78** (-0.76%) | 2026-12-10 |
 | **BLBD** | 2 | $61.73 | $41.69 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-40.08** (-32.46%) | 2026-12-09 |
 | **CELH** | 1 | $29.71 | $34.19 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+4.48** (++15.07%) | 2026-12-09 |
 | **CPRI** | 6 | $13.78 | $16.50 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+16.30** (++19.71%) | 2026-12-09 |
 | **GDS** | 1 | $32.77 | $12.87 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-19.90** (-60.73%) | 2026-12-09 |
-| **LRCX** | 1 | $204.66 | $187.21 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-17.45** (-8.53%) | 2026-12-09 |
-| **MU** | 1 | $699.72 | $664.22 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-35.50** (-5.07%) | 2026-12-09 |
-| **NVDA** | 48 | $131.85 | $129.86 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-95.56** (-1.51%) | 2026-12-09 |
-| **SNDK** | 16 | $85.33 | $87.61 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+36.55** (++2.68%) | 2026-12-09 |
-| **AVGO** | 16 | $303.59 | $310.00 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+102.58** (++2.11%) | 2026-12-08 |
-| **BLBD** | 3 | $61.73 | $43.24 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-55.47** (-29.95%) | 2026-12-08 |
 
