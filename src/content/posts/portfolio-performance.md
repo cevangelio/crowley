@@ -1,6 +1,6 @@
 ---
 title: "BadOmen Algorithmic Portfolio Performance & PnL Report"
-pubDatetime: 2026-12-10T06:05:12.511020+08:00
+pubDatetime: 2026-12-11T00:00:16.912203+08:00
 description: "Live performance metrics, active holdings, and historic equity curve for the BadOmen automated paper trading portfolio."
 featured: true
 draft: false
@@ -16,11 +16,11 @@ Welcome to the live performance dashboard for **BadOmen**, our automated algorit
 ## 📊 Portfolio Summary
 | Performance Metric | Value | description |
 | :--- | :--- | :--- |
-| **Net Portfolio Equity** | **$97,405.31** | Total current liquidation value of cash and stock holdings |
-| **Total Unrealized P&L** | 🟢 **+$577.50** (+0.60%) | Total return of current open holdings |
-| **Cash Balance** | $82,525.67 | Idle reserve currency available for limit orders |
-| **Buying Power** | $339,836.92 | Margin-backed buying power for entry allocations |
-| **Report Updated** | `2026-12-10 06:05:12 (SGT)` | Timestamp of daily execution and sync run |
+| **Net Portfolio Equity** | **$97,063.27** | Total current liquidation value of cash and stock holdings |
+| **Total Unrealized P&L** | 🟢 **+$244.86** (+0.25%) | Total return of current open holdings |
+| **Cash Balance** | $76,062.81 | Idle reserve currency available for limit orders |
+| **Buying Power** | $331,244.82 | Margin-backed buying power for entry allocations |
+| **Report Updated** | `2026-12-11 00:00:16 (SGT)` | Timestamp of daily execution and sync run |
 
 ## 📈 Net Equity Growth Curve
 The chart below illustrates the historical performance of the account starting from our baseline capital funding of $100,000.00.
@@ -35,16 +35,17 @@ The chart below illustrates the exposure of our currently held active positions 
 ## 💼 Current Position Holdings
 | Ticker | Industry | Shares Owned | Average Entry Cost | Current Price | Unrealized P&L | Return (%) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AMTM** | Engineering & Construction | 125 | $25.95 | $24.59 | 🔴 $-169.50 | -5.23% |
-| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $177.10 | 🔴 $-57.04 | -6.05% |
-| **BLBD** | Farm & Heavy Construction Machinery | 4 | $61.73 | $42.50 | 🔴 $-76.92 | -31.15% |
-| **CPRI** | Luxury Goods | 9 | $13.78 | $17.06 | 🟢 +$29.52 | +23.80% |
-| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $104.34 | 🟢 +$270.48 | +27.56% |
-| **LRCX** | Semiconductor Equipment & Materials | 1 | $204.70 | $193.62 | 🔴 $-11.08 | -5.41% |
-| **MU** | Semiconductors | 2 | $697.91 | $735.63 | 🟢 +$75.43 | +5.40% |
-| **PATH** | Software - Infrastructure | 325 | $9.92 | $9.87 | 🔴 $-16.25 | -0.50% |
-| **SNDK** | Computer Hardware | 22 | $85.32 | $94.16 | 🟢 +$194.57 | +10.37% |
-| **WEN** | Restaurants | 257 | $8.02 | $9.34 | 🟢 +$338.28 | +16.41% |
+| **AMTM** | Engineering & Construction | 125 | $25.95 | $24.67 | 🔴 $-159.50 | -4.92% |
+| **AN** | Auto & Truck Dealerships | 5 | $188.51 | $176.95 | 🔴 $-57.79 | -6.13% |
+| **BLBD** | Farm & Heavy Construction Machinery | 4 | $61.73 | $41.82 | 🔴 $-79.64 | -32.25% |
+| **CPRI** | Luxury Goods | 9 | $13.78 | $16.58 | 🟢 +$25.20 | +20.32% |
+| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $101.31 | 🟢 +$234.12 | +23.85% |
+| **LRCX** | Semiconductor Equipment & Materials | 1 | $204.70 | $183.66 | 🔴 $-21.04 | -10.28% |
+| **MU** | Semiconductors | 2 | $697.39 | $739.72 | 🟢 +$84.64 | +6.07% |
+| **NU** | Banks - Regional | 246 | $12.76 | $12.48 | 🔴 $-67.79 | -2.16% |
+| **PATH** | Software - Infrastructure | 679 | $9.64 | $9.44 | 🔴 $-138.30 | -2.11% |
+| **SNDK** | Computer Hardware | 22 | $85.30 | $89.01 | 🟢 +$81.54 | +4.35% |
+| **WEN** | Restaurants | 257 | $8.02 | $9.36 | 🟢 +$343.42 | +16.65% |
 
 ## 🔴 Recent Realized Trades
 | Ticker | Shares Sold | Entry Price | Exit Price | Strategy Trigger | Realized Return | Exit Date |
