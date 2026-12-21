@@ -1,6 +1,6 @@
 ---
 title: "BadOmen Algorithmic Portfolio Performance & PnL Report"
-pubDatetime: 2026-12-22T00:00:15.934502+08:00
+pubDatetime: 2026-12-22T06:05:11.336519+08:00
 description: "Live performance metrics, active holdings, and historic equity curve for the BadOmen automated paper trading portfolio."
 featured: true
 draft: false
@@ -16,11 +16,11 @@ Welcome to the live performance dashboard for **BadOmen**, our automated algorit
 ## 📊 Portfolio Summary
 | Performance Metric | Value | description |
 | :--- | :--- | :--- |
-| **Net Portfolio Equity** | **$97,532.04** | Total current liquidation value of cash and stock holdings |
-| **Total Unrealized P&L** | 🟢 **+$667.42** (+0.69%) | Total return of current open holdings |
-| **Cash Balance** | $87,169.44 | Idle reserve currency available for limit orders |
-| **Buying Power** | $358,495.15 | Margin-backed buying power for entry allocations |
-| **Report Updated** | `2026-12-22 00:00:15 (SGT)` | Timestamp of daily execution and sync run |
+| **Net Portfolio Equity** | **$97,418.90** | Total current liquidation value of cash and stock holdings |
+| **Total Unrealized P&L** | 🟢 **+$557.27** (+0.58%) | Total return of current open holdings |
+| **Cash Balance** | $90,489.39 | Idle reserve currency available for limit orders |
+| **Buying Power** | $362,162.30 | Margin-backed buying power for entry allocations |
+| **Report Updated** | `2026-12-22 06:05:11 (SGT)` | Timestamp of daily execution and sync run |
 
 ## 📈 Net Equity Growth Curve
 The chart below illustrates the historical performance of the account starting from our baseline capital funding of $100,000.00.
@@ -35,15 +35,16 @@ The chart below illustrates the exposure of our currently held active positions 
 ## 💼 Current Position Holdings
 | Ticker | Industry | Shares Owned | Average Entry Cost | Current Price | Unrealized P&L | Return (%) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AMTM** | Engineering & Construction | 125 | $25.95 | $25.85 | 🔴 $-12.00 | -0.37% |
-| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $101.65 | 🟢 +$238.20 | +24.27% |
-| **MSFT** | Software - Infrastructure | 7 | $462.56 | $465.11 | 🟢 +$17.86 | +0.55% |
-| **SNDK** | Computer Hardware | 2 | $85.29 | $88.64 | 🟢 +$6.69 | +3.92% |
-| **WEN** | Restaurants | 257 | $8.02 | $9.64 | 🟢 +$416.67 | +20.21% |
+| **AMTM** | Engineering & Construction | 125 | $25.95 | $25.04 | 🔴 $-113.25 | -3.49% |
+| **ITRI** | Scientific & Technical Instruments | 12 | $81.80 | $100.95 | 🟢 +$229.80 | +23.41% |
+| **SNDK** | Computer Hardware | 1 | $85.29 | $91.35 | 🟢 +$6.06 | +7.11% |
+| **WEN** | Restaurants | 257 | $8.02 | $9.71 | 🟢 +$434.66 | +21.08% |
 
 ## 🔴 Recent Realized Trades
 | Ticker | Shares Sold | Entry Price | Exit Price | Strategy Trigger | Realized Return | Exit Date |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **MSFT** | 7 | $462.56 | $461.49 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-7.48** (-0.23%) | 2026-12-22 |
+| **SNDK** | 1 | $85.33 | $89.52 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+4.19** (++4.92%) | 2026-12-22 |
 | **SNDK** | 1 | $85.33 | $88.28 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+2.95** (++3.46%) | 2026-12-19 |
 | **CPRI** | 1 | $13.78 | $14.93 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+1.15** (++8.35%) | 2026-12-18 |
 | **SNDK** | 1 | $85.33 | $97.44 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+12.11** (++14.20%) | 2026-12-18 |
@@ -52,6 +53,4 @@ The chart below illustrates the exposure of our currently held active positions 
 | **HUBS** | 20 | $158.85 | $161.28 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+48.60** (++1.53%) | 2026-12-17 |
 | **SNDK** | 1 | $85.33 | $88.70 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+3.37** (++3.95%) | 2026-12-17 |
 | **TPG** | 76 | $42.34 | $42.55 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+15.96** (++0.50%) | 2026-12-17 |
-| **CPRI** | 1 | $13.78 | $15.00 | Exit Strategy (Growth Decel / SMA break) | 🟢 **+$+1.22** (++8.85%) | 2026-12-16 |
-| **GOOGL** | 12 | $268.68 | $266.12 | Exit Strategy (Growth Decel / SMA break) | 🔴 **$-30.74** (-0.95%) | 2026-12-16 |
 
